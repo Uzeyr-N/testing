@@ -56,7 +56,10 @@ class Name{
 		this.sex = sex  
 	}
 	displayDetails(){
-		
+
 	}
 }
 console.log(text1)
+
+
+const str = ' let this bee a test' 
