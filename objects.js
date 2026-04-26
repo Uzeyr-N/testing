@@ -41,8 +41,22 @@ const civic = new CarFactory('Mini','cooper',4,'blue')
 console.log(civic)
 
 
+//----Array Destructuring
+
 const arr = ['col1','col2','col3'];
 
 const [text1,text2,text3] = arr;
 
+
+class Name{
+	constructor(fName,sName,dob,sex = 'unknown'){
+		this.fIrstName = fName,
+		this.Sname = sName,
+		this.BDay = dob,
+		this.sex = sex  
+	}
+	displayDetails(){
+		
+	}
+}
 console.log(text1)
