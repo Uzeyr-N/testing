@@ -6,21 +6,16 @@
 //         .then(data=> console.log(data))
 // }
 
-
-
-    // const data = fetch('https://openlibrary.org//search.json?q=harry%20potter&fields=*,availability&limit=1')
-    //     .then(res => res.json())
-    // //.then(data=> console.log(data.q))
-    //     .then(data=> console.log(data.docs))
+// const data = fetch('https://openlibrary.org//search.json?q=harry%20potter&fields=*,availability&limit=1')
+//     .then(res => res.json())
+// //.then(data=> console.log(data.q))
+//     .then(data=> console.log(data.docs))
 
 // const person = {
 //     name: 'johm',
 //     age: 15,
 //     sex: 'm'
 // }
-
-
-
 
 class MultiPerson {
   constructor(name, age, sex, dob) {
@@ -31,20 +26,16 @@ class MultiPerson {
   }
 }
 
-
-class School extends MultiPerson{
-  constructor(name,age,sex,dob,school){
-  super(name,age,sex,dob) 
+class School extends MultiPerson {
+  constructor(name, age, sex, dob, school) {
+    super(name, age, sex, dob);
     this.school = school;
   }
 }
 
+const charlie = new MultiPerson("charlie", 5, "f", `23/02/1988`, "essex");
 
-const charlie = new MultiPerson('charlie',5,'f',`23/02/1988`,'essex')
-
-
-
-console.log(School.school)
+console.log(School.school);
 
 //const update = {name,age,DOB} = person
 //update.DOB = '23/02/1988'
@@ -55,4 +46,3 @@ console.log(School.school)
 //let bob = new person('bob', 23, 'F', '11/22/20045')
 
 //console.log(bob)
-

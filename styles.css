@@ -1,25 +1,42 @@
-
 *{
     padding: 0;
     margin: 0;
-    background-color: black;
     text-decoration: none;
+    box-sizing: border-box;
+    font-size: 16px;
 
 }
 
-image{
-    border: solid 5px wheat;
-    height: 250px;
-    width: 250px;
+body{
+    display: flex;
+    color: wheat;
+}                                 
+
+p{
+    display: block;
+    background-color: slategray;
+    color: orange;
+    font-weight: 800;
+    font-size: 2em;
+    /* text-align: center; */
 }
 
-section{
-    position: absolute;
-    height: 300px;
-    width: 300px;
-    background-color: cadetblue;
-    top: 30%;
-    left: 50%;
-    transform: translate(-50% ,-3%);    
+div{
+    background-color: black;
+    width: 33.33%;
+    height: 200px;
+    text-align: center;
+    border: 10px green solid;
+    flex-grow: 4em;
+    
+}
+li{
+    list-style: none;
 }
 
+
+
+
+#target{
+    border: red solid;
+}
